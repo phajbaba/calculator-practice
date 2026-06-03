@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+  </head>
+  <body>
+    VALUE 1: <input type="text" id="val1" />
+    <br />
+    VALUE 2: <input type="text" id="val2" />
+    <br />
+    RESULT: <input type="text" id="result" /> <br />
+    <br />
+    <button onclick="addition()">+</button>
+    <button onclick="subtraction()">-</button>
+    <button onclick="division()">/</button>
+    <button onclick="multiplication()">*</button>
+  </body>
+
+  <script>
+    function addition() {
+      let v1 = Number(val1.value);
+      let v2 = Number(val2.value);
+      let r = v1 + v2;
+      result.value = r;
+    }
+
+    function subtraction() {
+      let v1 = val1.value;
+      let v2 = val2.value;
+      let r = v1 - v2;
+      result.value = r;
+    }
+
+    function division() {
+      let v1 = val1.value;
+      let v2 = val2.value;
+      let r = v1 / v2;
+      result.value = r;
+    }
+
+    function multiplication() {
+      let v1 = val1.value;
+      let v2 = val2.value;
+      let r = v1 * v2;
+      result.value = r;
+    }
+  </script>
+</html>
